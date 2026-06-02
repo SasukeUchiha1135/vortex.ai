@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="description" content="VortexAI — Google Gemini sun'iy intellektiga asoslangan zamonaviy chat-platforma. Har qanday savollaringizga tez, aqlli va to'liq javoblar toping." />
+    <meta name="keywords" content="sun'iy intellekt, vortexai, o'zbek tilida chat, gemini uzbekcha, ai uzbek, aqlli yordamchi" />
+    <meta name="author" content="VortexAI Group" />
+    <meta name="theme-color" content="#0a090f" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VortexAI — Sun'iy intellekt yangi avlodi" />
+    <meta property="og:description" content="Google Gemini sun'iy intellekti bilan ishlaydigan aqlli yordamchi. Savollaringizga o'zbek tilida tezkor va tahliliy javoblar oling." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=630&q=80" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="VortexAI — Sun'iy intellekt yangi avlodi" />
+    <meta property="twitter:description" content="Google Gemini sun'iy intellekti bilan ishlaydigan aqlli yordamchi. Savollaringizga o'zbek tilida tezkor va tahliliy javoblar oling." />
+    
+    <title>VortexAI — Sun'iy intellekt yangi avlodi</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
+    <!-- Custom Favicon SVG -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%234285f4'/><stop offset='50%' stop-color='%23a855f7'/><stop offset='100%' stop-color='%23f97316'/></linearGradient></defs><path d='M50 5 L55 45 L95 50 L55 55 L50 95 L45 55 L5 50 L45 45 Z' fill='url(%23g)'/></svg>" />
+
+    <!-- Custom Global Scrollbar & Selection Styles -->
+    <style>
+      /* Scrollbar Styling */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0a090f;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1c1929;
+        border-radius: 9999px;
+        border: 2px solid #0a090f;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(107, 100, 128, 0.4);
+      }
+      
+      /* Selection Highlight Color */
+      ::selection {
+        background: rgba(66, 133, 244, 0.25);
+        color: #ffffff;
+      }
+      
+      /* Smooth transitions */
+      html {
+        scroll-behavior: smooth;
+        background-color: #0a090f;
+      }
+    </style>
+    
+    <!-- DevTools / View Source Code Blocker & Security Protection Script -->
+    <script>
+      (function() {
+        // 1. Disable Right Click Context Menu
+        document.addEventListener('contextmenu', function(e) {
+          e.preventDefault();
+        });
+
+        // 2. Intercept key combinations (including Windows, Linux, and macOS / Safari keys)
+        document.addEventListener('keydown', function(e) {
+          // Disable F12 (All systems)
+          if (e.keyCode === 123 || e.key === 'F12') {
+            e.preventDefault();
+            return false;
+          }
+
+          // Disable Ctrl+Shift+I (Windows/Linux) / Cmd+Opt+I (macOS Safari/Chrome) / Cmd+Shift+I (macOS Firefox)
+          if (
+            ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.keyCode === 73)) || 
+            (e.metaKey && e.altKey && (e.key === 'I' || e.key === 'i' || e.keyCode === 73))
+          ) {
+            e.preventDefault();
+            return false;
+          }
+
+          // Disable Ctrl+Shift+J (Windows/Linux) / Cmd+Opt+J (macOS Safari/Chrome)
+          if (
+            ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'J' || e.key === 'j' || e.keyCode === 74)) ||
+            (e.metaKey && e.altKey && (e.key === 'J' || e.key === 'j' || e.keyCode === 74))
+          ) {
+            e.preventDefault();
+            return false;
+          }
+
+          // Disable Ctrl+Shift+C (Windows/Linux) / Cmd+Opt+C (macOS Safari) / Cmd+Shift+C (macOS Chrome)
+          if (
+            ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'C' || e.key === 'c' || e.keyCode === 67)) ||
+            (e.metaKey && e.altKey && (e.key === 'C' || e.key === 'c' || e.keyCode === 67))
+          ) {
+            e.preventDefault();
+            return false;
+          }
+
+          // Disable Ctrl+U / Cmd+U (View Source) or Cmd+Opt+U (macOS Safari View Source)
+          if (
+            ((e.ctrlKey || e.metaKey) && (e.key === 'U' || e.key === 'u' || e.keyCode === 85)) ||
+            (e.metaKey && e.altKey && (e.key === 'U' || e.key === 'u' || e.keyCode === 85))
+          ) {
+            e.preventDefault();
+            return false;
+          }
+
+          // Disable Ctrl+S / Cmd+S (Save Page)
+          if ((e.ctrlKey || e.metaKey) && (e.key === 'S' || e.key === 's' || e.keyCode === 83)) {
+            e.preventDefault();
+            return false;
+          }
+        });
+
+        // 3. Prevent dragging of images or content to select code
+        document.addEventListener('dragstart', function(e) {
+          e.preventDefault();
+        });
+
+        // 4. Advanced DevTools Detector (Debugger Trap)
+        // Detects if Console/Debugger is open by counting delay on debugger step
+        setInterval(function() {
+          try {
+            var before = new Date().getTime();
+            debugger;
+            var after = new Date().getTime();
+            if (after - before > 100) {
+              // DevTools is open, overwrite page layout instantly
+              document.body.innerHTML = `
+                <div style="font-family: 'Plus Jakarta Sans', sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; background-color: #0a090f; color: #ff4a4a; padding: 24px; text-align: center; box-sizing: border-box;">
+                  <div style="width: 64px; height: 64px; border-radius: 18px; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="%23ff4a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                  </div>
+                  <h1 style="font-size: 26px; font-weight: 800; color: #ffffff; margin: 0 0 12px 0; letter-spacing: -0.025em;">🔒 XAVFSIZLIK TIZIMI FAOL!</h1>
+                  <p style="font-size: 14px; color: #a89fc0; max-width: 480px; line-height: 1.6; margin: 0 auto 24px auto;">
+                    Xavfsizlik siyosatiga ko'ra VortexAI tizimining ichki dastur kodlarini, skriptlarini yoki piksellarini tahlil qilish qat'iyan taqiqlanadi. Iltimos, inspeksiya oynasini yoping va o'tishni tiklang.
+                  </p>
+                  <button onclick="window.location.reload()" style="background: linear-gradient(135deg, #a855f7, #6366f1); border: none; padding: 12px 24px; border-radius: 12px; color: white; font-weight: 700; cursor: pointer; font-size: 13px; transition: opacity 0.2s;">
+                    Sahifani Qayta Yuklash
+                  </button>
+                </div>
+              `;
+            }
+          } catch(err) {}
+        }, 1000);
+
+        // 5. Override Console actions to silence output
+        try {
+          if (window.console) {
+            var methods = ['log', 'warn', 'info', 'error', 'dir', 'clear', 'table'];
+            for (var i = 0; i < methods.length; i++) {
+              window.console[methods[i]] = function() {
+                return false;
+              };
+            }
+          }
+        } catch(err) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#0a090f] text-[#ede8f5]">
+    <div id="root">
+      <!-- Fallback styled guide for local file:// access or module block failures -->
+      <div style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; background-color: #0a090f; padding: 24px; box-sizing: border-box;">
+        <div style="background: radial-gradient(100% 100% at 50% 0%, #171526 0%, #0d0c15 100%); border: 1px solid rgba(168, 85, 247, 0.2); border-radius: 20px; max-width: 640px; width: 100%; padding: 40px; box-shadow: 0 20px 50px rgba(0,0,0,0.5); text-align: left;">
+          
+          <!-- Animated gradient icon -->
+          <div style="width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, #4285f4, #a855f7, #f97316); display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 28px; height: 28px;">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+            </svg>
+          </div>
+
+          <!-- Title -->
+          <h2 style="font-size: 24px; font-weight: 800; color: #ffffff; margin: 0 0 12px 0; letter-spacing: -0.025em; line-height: 1.2;">
+            VortexAI — Tizim Haqida Ma'lumot
+          </h2>
+          <p style="font-size: 14px; color: #a89fc0; margin: 0 0 24px 0; line-height: 1.6;">
+            Siz ushbu sahifani to'g'ridan-to'g'ri brauzerda ochgansiz. Loyiha muvaffaqiyatli yuklanishi yoki offline rejimda ishlashi uchun quyidagi tavsiyalarga amal qiling.
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.08); margin: 24px 0;">
+
+          <!-- Tabs or language options in one screen -->
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            
+            <!-- Uzbek Guide -->
+            <div>
+              <h3 style="font-size: 15px; font-weight: 700; color: #ec4899; margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px;">
+                🇺🇿 1. O'ZBEKCHA YO'RIQNOMA
+              </h3>
+              <ul style="font-size: 13px; color: #d1cbdc; padding-left: 20px; margin: 0; line-height: 1.6;">
+                <li style="margin-bottom: 6px;">
+                  <strong>Muammo sababi:</strong> Siz manba fayllar turgan <code style="font-family: monospace; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #f472b6;">index.html</code>ni bevosita ochdingiz. Zamonaviy brauzerlar xavfsizlik tufayli ushbu rejimda JS modullarini yuklamaydi.
+                </li>
+                <li style="margin-bottom: 6px;">
+                  <strong>Yechim (Oson yo'li):</strong> Loyihaning to'liq offline yig'ilgan nusxasini oching. Buning uchun shu papkadagi <strong><code style="font-family: monospace; background: rgba(59,130,246,0.15); padding: 2px 6px; border-radius: 4px; color: #60a5fa;">dist/index.html</code></strong> faylini kompyuteringizda oching. U bir dona o'zida hamma narsani jamlagan va offline rejimda to'liq ishlashga javob beradi!
+                </li>
+                <li>
+                  <strong>Tizimli ishga tushirish:</strong> Terminalda <code style="font-family: monospace; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #c084fc;">npm run dev</code> buyrug'ini yozing va <a href="http://localhost:3000" style="color: #60a5fa; text-decoration: none; font-weight: 500;">http://localhost:3000</a> orqali kiring.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Russian Guide -->
+            <div>
+              <h3 style="font-size: 15px; font-weight: 700; color: #3b82f6; margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px;">
+                🇷🇺 2. РУССКОЕ РУКОВОДСТВО
+              </h3>
+              <ul style="font-size: 13px; color: #d1cbdc; padding-left: 20px; margin: 0; line-height: 1.6;">
+                <li style="margin-bottom: 6px;">
+                  <strong>Причина:</strong> Вы открыли файл напрямую через браузер. Современные браузеры блокируют загрузку ES-модулей безопасности из-за CORS ограничений.
+                </li>
+                <li style="margin-bottom: 6px;">
+                  <strong>Решение (Простое):</strong> Откройте скомпилированный, полностью автономный файл в папке <strong><code style="font-family: monospace; background: rgba(59,130,246,0.15); padding: 2px 6px; border-radius: 4px; color: #60a5fa;">dist/index.html</code></strong>. Он содержит все ресурсы в одном файле и работает оффлайн!
+                </li>
+                <li>
+                  <strong>Запуск разработчика:</strong> Выполните в терминале команду <code style="font-family: monospace; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #c084fc;">npm run dev</code> и откройте ссылку <a href="http://localhost:3000" style="color: #60a5fa; text-decoration: none; font-weight: 500;">http://localhost:3000</a>.
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+          <div style="font-size: 11px; text-align: center; color: #6b6480; margin-top: 32px; font-family: monospace;">
+            VortexAI · Built with High Intelligence Core
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: uz-payout-app
+    env: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: NODE_ENV
+        value: "production"
+      - key: GEMINI_API_KEY
+        value: "AIzaSyBty81idQCkJIsqoNxkWWXnJ1xLs_bezdg"
+      - key: APP_URL
+        value: "https://ais-dev-2kghlngkkc2szvaq35h5ms-248742335417.asia-southeast1.run.app"
+      - key: OCTO_SHOP_ID
+        value: "42647"
+      - key: OCTO_SECRET_KEY
+        value: "5142e3d7-7c03-4429-b615-3e670084f352"
+      - key: PAYOUT_CARD_NUMBER
+        value: "6262 5700 5943 0142"
+      - key: PAYOUT_CARD_EXPIRY
+        value: "10/28"
